@@ -1,0 +1,26 @@
+PHẦN CẬP NHẬT NHÁNH MAIN – PHÒNG THỰC HÀNH 3D THỐNG NHẤT
+
+Cách dùng: giải nén gói này tại thư mục gốc repository hiện tại, giữ nguyên cấu trúc KHTNSO-main/.
+Chỉ ghi đè/thêm đúng các tệp có trong gói. Không thay toàn bộ repository.
+
+Tệp thêm mới:
+- KHTNSO-main/README_PRACTICE_ROOM_UNIFIED_V1.md
+- KHTNSO-main/src/components/practice/PracticeRoom.tsx
+- KHTNSO-main/src/components/practice/modules/BowlCircumference.tsx
+- KHTNSO-main/src/components/practice/modules/Khtn7Practice.tsx
+- KHTNSO-main/src/components/practice/modules/MeasurementDashboard.tsx
+- KHTNSO-main/src/components/practice/modules/PencilCircumference.tsx
+- KHTNSO-main/src/components/practice/modules/StoneVolume.tsx
+- KHTNSO-main/src/components/practice/modules/TableLength.tsx
+
+Tệp thay thế:
+- KHTNSO-main/src/app/practice/bowl-circumference/page.tsx
+- KHTNSO-main/src/app/practice/khtn7/page.tsx
+- KHTNSO-main/src/app/practice/page.tsx
+- KHTNSO-main/src/app/practice/pencil-circumference/page.tsx
+- KHTNSO-main/src/app/practice/stone-volume/page.tsx
+- KHTNSO-main/src/app/practice/table-length/page.tsx
+- KHTNSO-main/src/app/simulations/page.tsx
+
+Không có thay đổi đối với .env, .env.example, package.json, schema/migration Supabase hoặc mã nguồn các phòng khác.
+Sau khi chép tệp, chạy kiểm tra build/typecheck trong môi trường dự án trước khi deploy.
